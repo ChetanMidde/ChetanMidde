@@ -1,4 +1,4 @@
-<h1>Hi👋 I'm</h1>
+<h1>Hi👋 I'm Chetan Midde</h1>
 <p>Computer Science Engineering Student | Software Developer 👨‍💻 CSE Undergraduate | Coding Enthusiast 💡 Computer Science Student | DSA & Java Learner 🔥 Core CSE | Passionate Programmer 🖥️ Aspiring Software Engineer | CSE Student 📚 Computer Science Engineering | Java | SQL | DSA ⚡ CSE Student | Exploring Software Development 💻 Turning Logic into Code | Core CSE 🌱 Learning, Coding & Growing in Computer Science</p>
 <h2>🚀 Languages and Tools I Use</h2>
 <p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="42" height="42" /></a>
